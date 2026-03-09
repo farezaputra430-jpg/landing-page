@@ -1,0 +1,31 @@
+/* Styling Tambahan */
+        .section-padding {
+            padding: 6rem 0;
+        }
+        .banner {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('Martabak Favoritnya Para FOOD BLOGGER.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+        }
+        .card-service {
+            transition: transform 0.3s ease;
+        }
+        .card-service:hover {
+            transform: translateY(-10px);
+        }
+        .review-card {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            background: #f8f9fa;
+        }
+        .subscribe-section {
+            background-color: #f8f9fa;
+        }
+        footer {
+            background-color: #FE9E0B;
+        }
+        .brand-text {
+          font-family:'Playfair Display', serif;
+          font-size: 1.5rem;
+          color: #FE9E0B;
+        }
